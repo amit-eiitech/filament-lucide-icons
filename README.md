@@ -135,4 +135,14 @@ The Lucide enum is based on the MIT-licensed implementation by CodeWithDennis. C
 
 ## License
 
-This package is open-sourced software licensed under the MIT license.
+This package is open-sourced software licensed under the [MIT License](LICENSE).
+
+---
+
+<img src="https://github.com/amit-eiitech.png" alt="Alt text" width="56">
+
+**Developed and maintained by [Amit Haldar](https://github.com/amit-eiitech)**
+
+From [Eii Tech Solutions](https://eiitechsolutions.com)
+
+If you find this package useful, consider giving it a ⭐ on [GitHub](https://github.com/amit-eiitech/arqon-forms)!

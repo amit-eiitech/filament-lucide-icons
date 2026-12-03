@@ -3,12 +3,22 @@
   "description": "A Filament plugin for Lucide icons with global stroke width configuration.",
   "type": "library",
   "license": "MIT",
+  "authors": [
+    {
+      "name": "Amit Haldar",
+      "email": "info@eiitechsolutions.com",
+      "homepage": "https://github.com/amit-eiitech",
+      "role": "Developer"
+    }
+  ],
   "keywords": [
     "laravel",
     "filament",
     "filament-plugin",
+    "filament-essential",
     "lucide",
-    "icons"
+    "icons",
+    "icon-stroke-width"
   ],
   "require": {
     "php": "^8.2",
